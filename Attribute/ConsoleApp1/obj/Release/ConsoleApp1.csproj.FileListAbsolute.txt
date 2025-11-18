@@ -1,0 +1,7 @@
+K:\.net code\ConsoleApp1\ConsoleApp1\bin\Release\ConsoleApp1.exe.config
+K:\.net code\ConsoleApp1\ConsoleApp1\bin\Release\ConsoleApp1.exe
+K:\.net code\ConsoleApp1\ConsoleApp1\bin\Release\ConsoleApp1.pdb
+K:\.net code\ConsoleApp1\ConsoleApp1\obj\Release\ConsoleApp1.csproj.AssemblyReference.cache
+K:\.net code\ConsoleApp1\ConsoleApp1\obj\Release\ConsoleApp1.csproj.CoreCompileInputs.cache
+K:\.net code\ConsoleApp1\ConsoleApp1\obj\Release\ConsoleApp1.exe
+K:\.net code\ConsoleApp1\ConsoleApp1\obj\Release\ConsoleApp1.pdb
